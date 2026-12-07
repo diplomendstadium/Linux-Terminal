@@ -6,8 +6,9 @@ Linux       /`\_/`\
 Terminal   //  _  \\
           | \     )|_
 Stand:   /`\_`>  <_/ \
-25.11.26 \__/'---'\__/
+07.12.26 \__/'---'\__/
 
+Liebevoll von menschlicher Hand ohne KI gepflegt :-)
 
 https://github.com/diplomendstadium/Linux-Terminal
 
@@ -225,6 +226,8 @@ borg create --list --stats --progress /pfad/backup::{now} MeineDaten/ | Erzeugt 
 borg delete --stats --list /pfad/backup::backupname | löscht ein Backup
 borg compact --progress --verbose /pfad/backup | Löscht unnötige Daten
 borg create --list --stats --progress /pfad/backup::{now} MeineDaten/ --exclude='*.'{iso,mp4,ova,img} | spart Speicherplatz
+borg mount /path/to/repo /tmp/mymountpoint | Alle Backups eines Borgbackups als Datenträger zum durchstöbern laden
+borg umount /tmp/mymountpoint | Aushängen nicht vergessen
 
 # Automatische Transkripte mit Whisper
 sudo apt update && sudo apt install -y pipx ffmpeg | Installation vorbereiten
